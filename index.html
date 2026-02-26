@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Sai Chandana | Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- 3D Scripts -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.globe.min.js"></script>
+
+<style>
+body { margin:0; font-family:Arial; color:white; }
+
+#vanta-bg {
+position:fixed;
+width:100%;
+height:100%;
+z-index:-1;
+}
+
+.navbar { background:rgba(0,0,0,0.8); }
+
+.hero {
+padding-top:180px;
+text-align:center;
+}
+
+.highlight { color:#00f2fe; }
+
+section { padding:80px 0; }
+
+.card {
+background:rgba(0,0,0,0.8);
+color:white;
+border:none;
+transition:0.3s;
+}
+
+.card:hover { transform:translateY(-10px); }
+
+footer {
+background:black;
+padding:15px;
+text-align:center;
+}
+</style>
+</head>
+
+<body>
+
+<div id="vanta-bg"></div>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+<div class="container">
+<a class="navbar-brand" href="#">Sai Chandana</a>
+
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="#home">Home</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#projects">Projects</a>
+</li>
+
+<li class="nav-item dropdown">
+<a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+Education
+</a>
+<ul class="dropdown-menu">
+<li><a class="dropdown-item" href="education.html">Academic Details</a></li>
+<li><a class="dropdown-item" href="education.html#internship">Internships</a></li>
+<li><a class="dropdown-item" href="education.html#skills">Skills</a></li>
+</ul>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#contact">Contact</a>
+</li>
+
+</ul>
+</div>
+</div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+<div class="container">
+<h5>ELECTRONICS & COMMUNICATION ENGINEER</h5>
+
+<h1>
+Hi, I'm <span class="highlight">Sai Chandana Shikharammetla</span>
+</h1>
+
+<p>
+AI & Embedded Systems Enthusiast
+</p>
+
+<a href="resume.pdf" download class="btn btn-info me-2">
+Download Resume
+</a>
+
+<a href="#projects" class="btn btn-outline-light">
+View Projects
+</a>
+
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+<div class="container">
+<h2 class="text-center mb-5">Projects</h2>
+
+<div class="row">
+
+<div class="col-md-6">
+<div class="card p-4">
+<h4><a href="project1.html" class="text-info text-decoration-none">
+Drowsy Driver Detection System
+</a></h4>
+<p>AI-based driver monitoring system using OpenCV.</p>
+</div>
+</div>
+
+<div class="col-md-6">
+<div class="card p-4">
+<h4><a href="project2.html" class="text-info text-decoration-none">
+Regenerative Braking System
+</a></h4>
+<p>Automotive energy recovery system design.</p>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<div class="container text-center">
+<h2>Contact</h2>
+<p>📧 saichandanashikharammetla@gmail.com</p>
+<p>📞 7981904012</p>
+</div>
+</section>
+
+<footer>
+© 2026 Sai Chandana
+</footer>
+
+<!-- 3D Globe Background -->
+<script>
+VANTA.GLOBE({
+el: "#vanta-bg",
+mouseControls: true,
+touchControls: true,
+backgroundColor: 0x000000,
+color: 0x00f2fe,
+size: 1.1
+});
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
